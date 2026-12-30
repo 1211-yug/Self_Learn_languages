@@ -1,16 +1,63 @@
-# React + Vite
+# Careerly – Job Listing UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive job listing page built with React and Vite. It displays job openings as cards, using reusable components and props.
 
-Currently, two official plugins are available:
+> The job details on this page are sample data for practice. They are not real openings.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Reusable `Card`, `Header` and `Footer` components
+- Job cards rendered from an array using `map()`
+- Responsive grid: 3, 2 or 1 column depending on screen size
+- Sticky header, hover effects and card entry animations
+- Reduced-motion support
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React 19
+- Vite
+- CSS3 (Grid, Flexbox, animations)
+- Lucide React (icons)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+```bash
+git clone https://github.com/1211-yug/YOUR-REPO-NAME.git
+cd YOUR-REPO-NAME
+npm install
+npm run dev
+```
+
+Then open the local URL shown in the terminal.
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Card.jsx
+│   ├── Footer.jsx
+│   └── Header.jsx
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## What I Learned
+
+- Breaking a UI into components
+- Passing data with props
+- Rendering lists in React
+- Building responsive layouts with CSS Grid
+
+## Future Improvements
+
+- Job search and filters
+- Working Save and Apply buttons
+- Fetching jobs from an API
+
+## Connect With Me
+
+- GitHub: [1211-yug](https://github.com/1211-yug)
+- LinkedIn: [Yug Patel](https://www.linkedin.com/in/yug-patel-bb5b0a362/)
