@@ -1,4 +1,7 @@
 import Card from './components/Card'
+import Header from './components/Header'
+import Footer from './components/Footer'
+import './App.css'
 
 const App = () => {
 
@@ -106,12 +109,23 @@ const App = () => {
 ];
 
   return (
-    <div className="parent">
-        {jobOpenings.map(function(elem, index){
-          return <div key={index}>
-              <Card company={elem.companyName} post={elem.post} brandlogo={elem.brandLogo} dateposted={elem.datePosted} tag1={elem.tag1} tag2={elem.tag2} pay={elem.pay} location={elem.location} />
-            </div>
-        })}
+    <div className="app-shell">
+      <Header />
+      <main>
+        <section className="jobs-intro" id="jobs">
+          <p className="eyebrow">YOUR NEXT OPPORTUNITY STARTS HERE</p>
+          <h1>Find a job you love.</h1>
+          <p>Explore {jobOpenings.length} opportunities from teams building the future.</p>
+        </section>
+        <section className="parent" aria-label="Available jobs">
+          {jobOpenings.map(function(elem, index){
+            return <div key={index}>
+                <Card company={elem.companyName} post={elem.post} brandlogo={elem.brandLogo} dateposted={elem.datePosted} tag1={elem.tag1} tag2={elem.tag2} pay={elem.pay} location={elem.location} />
+              </div>
+          })}
+        </section>
+      </main>
+      <Footer />
     </div>
   )
 }
